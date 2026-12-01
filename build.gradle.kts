@@ -12,3 +12,8 @@ tasks.register("legacyStatus") {
         println("See docs/CANONICAL_SOURCES.md and migration/addons.json.")
     }
 }
+
+tasks.register("testClasses") {
+    group = "verification"
+    description = "No-op task for CodeQL Java autobuild compatibility in this legacy archive."
+}
